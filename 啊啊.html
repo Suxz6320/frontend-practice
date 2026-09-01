@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>《86‑不存在的战区》</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-main: #12141a;
+      --bg-card: #1e222b;
+      --text-color: #e2e4e9;
+      --text-sub: #cbd0d8;
+      --title-color: #f04b5c;
+      --sub-title: #ff7885;
+      --link-color: #58b0ff;
+      --border-color: #333844;
+    }
+
+    .light-mode {
+      --bg-main: #f4f5f7;
+      --bg-card: #ffffff;
+      --text-color: #222428;
+      --text-sub: #444852;
+      --title-color: #d83b4c;
+      --sub-title: #e05c6a;
+      --link-color: #0066cc;
+      --border-color: #dde0e6;
+    }
+
+    body {
+      font-family: "Microsoft Yahei", system-ui, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-color);
+      line-height: 1.8;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 30px 20px;
+      transition: background 0.4s, color 0.4s;
+      /* 背景图占位，把url替换成你的背景图片 */
+      background-image: url("");
+      background-attachment: fixed;
+      background-size: cover;
+      background-blend-mode: overlay;
+    }
+
+    .theme-btn{
+      position: fixed;
+      top:16px;
+      right:20px;
+      padding:8px 14px;
+      border-radius:6px;
+      border:none;
+      background-color: var(--bg-card);
+      color: var(--text-color);
+      cursor: pointer;
+      box-shadow: 0 2px 8px #00000033;
+    }
+
+    .card{
+      background-color: var(--bg-card);
+      padding:24px 28px;
+      border-radius:12px;
+      margin-bottom:24px;
+      border:1px solid var(--border-color);
+      transition: transform 0.25s ease;
+    }
+    .card:hover{
+      transform: translateY(-4px);
+    }
+
+    h1 {
+      text-align: center;
+      color: var(--title-color);
+      font-size: 2rem;
+      margin-bottom: 28px;
+      padding-bottom:12px;
+      border-bottom: 2px solid var(--border-color);
+    }
+    h2 {
+      color:var(--sub-title);
+      margin:0 0 14px;
+      font-size:1.4rem;
+    }
+    p {
+      margin-bottom:14px;
+      color:var(--text-sub);
+    }
+    ul,ol {
+      padding-left:24px;
+      margin-bottom:16px;
+    }
+    li {
+      margin-bottom:18px;
+    }
+    a {
+      color:var(--link-color);
+      text-decoration:none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    img {
+      max-width:100%;
+      border-radius:8px;
+      margin-top:10px;
+      border:2px solid var(--border-color);
+    }
+  </style>
+</head>
+<body>
+<button class="theme-btn" onclick="toggleTheme()">切换浅色/深色模式</button>
+
+  <h1>《86‑不存在的战区》作品介绍</h1>
+
+  <div class="card">
+    <p>原名：86‑エイティシックス‑<br>
+    改编自安里朝都同名电击文库轻小说，插画shirabii，动画由A‑1 Pictures制作，全23集，分两部分播出：第1‑11集2021年4月，12‑23集2021年10月‑2022年3月播出。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>故事背景</h2>
+    <p>架空世界，齐亚德帝国制造大量人工智能无人兵器军团，对外发动战争。
+圣玛格诺利亚共和国对外宣称，本国使用无人机甲对抗军团，本国零伤亡。
+真相：共和国推行种族隔离，把有色人种驱逐到国境之外，这片土地不被承认，没有编号，被叫做“第86区”。这些少年少女被称为86，被迫驾驶被伪装成无人机的载人机甲，在前线送死，共和国国内假装他们不存在。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>剧情梗概</h2>
+    <ul>
+      <li>
+        <strong>上半部分（1‑11集）</strong>
+        <p>16岁贵族少女蕾娜（芙拉迪蕾娜·米利泽），共和国最年轻少校，作为远程管制官，精神同步指挥前线86士兵作战。她被分配到王牌部队先锋战队，队长是男主辛耶·诺赞（代号：送葬者Undertaker）。
+辛拥有特殊能力，可以听见敌方机械“军团”的意识声音。战队的少年少女日复一日在绝望战场厮杀。蕾娜身处后方，慢慢看清国家虚伪、残酷的真相。
+共和国打算把先锋战队派往没有补给、必死的“特别侦察任务”，战队踏上几乎有去无回的远征，与蕾娜被迫分离。</p>
+      </li>
+      <li>
+        <strong>下半部分（12‑23集）</strong>
+        <p>先锋战队侥幸存活，被齐亚德联邦收留，不再是被抛弃的消耗品，以士兵身份正式参战。
+此时“军团”仍在扩张，战争规模升级。蕾娜离开腐朽的共和国，前往联邦，历经磨难，和辛与先锋战队再次相遇。故事探讨战争创伤、种族歧视、生存的意义，不再只讲求生，走向对抗危机、寻找活下去的道路。</p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>主要人物</h2>
+    <ul>
+      <li>
+        <a href="https://baike.baidu.com/item/%E8%8A%99%E6%8B%89%E8%92%82%E8%95%BE%E5%A8%9C%C2%B7%E7%B1%B3%E5%88%A9%E6%9D%B0/22939601" target="_blank">芙拉蒂蕾娜·米利杰（Vladilena Milize）</a>
+        <p>共和国贵族少校。不同于麻木的同胞，共情86的苦难，坚持理想。前期无力改变体制，后期成长为强悍指挥官，外号“鲜血女王”，跨越身份隔阂，想要和辛他们并肩前行。</p>
+      </li>
+      <li>
+        <a href="https://baike.baidu.com/item/%E8%BE%9B%E8%80%B6%C2%B7%E8%AF%BA%E8%B5%9E/22939583?fromModule=lemma_inlink" target="_blank">辛耶·诺赞(Shinei Nouzen）</a>
+        <p>先锋战队队长，代号送葬者。见识无数同伴死亡，内心背负沉重伤痛，能听见军团的声音，机甲操作顶尖，一心奔赴战场，早期近乎求死。</p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>作品风格与看点</h2>
+    <ol>
+      <li>题材：战争、机甲、反歧视、悲剧向，偏严肃现实，不是爽番，有大量死亡、战争创伤描写，氛围压抑悲壮，后期逐步燃起希望。</li>
+      <li>制作：A‑1高水准，机甲战斗画面精良，配乐氛围感极强。</li>
+      <li>内核：探讨歧视、国家谎言、创伤、何为活着，描写特权阶层与被抛弃者之间的理解与隔阂。</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>作品内容部分图片</h2>
+    <img src="images/me.jpg" alt="我的照片">
+  </div>
+
+<script>
+function toggleTheme(){
+  document.body.classList.toggle('light-mode');
+}
+</script>
+</body>
+</html>
