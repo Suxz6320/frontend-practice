@@ -20,3 +20,13 @@ body{
     padding-top: 20px;
     background-color: rgb(255, 255, 255);
 }
+.body{
+    padding: 0 10rem;
+}
+.title{
+    padding-top: 5px;
+    text-align: center;
+}
+.B{
+    text-indent:2em;
+}
